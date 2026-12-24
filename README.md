@@ -8,7 +8,11 @@ Greetings! I'm Krrish Malhotra, a passionate computer science student with a str
 
 🚀 Krrish Malhotra 🚀  
 
-I am a B.Tech CSE (AIML) student passionate about building real-world solutions using AI/ML and web technologies. I enjoy solving problems and continuously improving my coding skills.
+Java Backend Developer | AI/ML Integration
+
+B.Tech CSE (AI & ML) 
+
+Building scalable backend applications using Java, Spring Boot, REST APIs, MySQL and Docker. Experienced in integrating Machine Learning models and Python-based ML services into real-world applications.
 
 ---
 
