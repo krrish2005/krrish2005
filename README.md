@@ -134,9 +134,20 @@ A machine learning application that classifies news articles as real or fake usi
 
 ## 📈 Contribution Activity
 
+---
+
+## 📈 Contribution Activity
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krrish2005&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="100%" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=krrish2005&theme=tokyo-night&hide_border=true&area=true"
+    alt="Krrish's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
+
+---
+
 
 ---
 
