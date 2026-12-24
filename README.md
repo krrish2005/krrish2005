@@ -134,15 +134,6 @@ A machine learning application that classifies news articles as real or fake usi
 
 ## 📈 Contribution Activity
 
----
-
-## 📈 Contribution Activity
-
-
----
-
-## 📈 Contribution Activity
-
 <p align="center">
   <img
     src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=krrish2005&theme=tokyo-night&hide_border=true&area=true"
